@@ -1,0 +1,355 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+
+body{
+    background-color: #5F7E0A;
+    font-family: "Inria", Serif;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 10px;
+}
+
+.navbar{
+    padding: 20px;  
+    grid-column: 1/11;
+    background-color: black;
+
+    #menu{
+        display: none;
+    }
+
+    ul{
+        list-style-type: none;
+        font-family: "Inria", Serif;
+        display: flex;
+        float: right;
+        font-size: 35px;
+    }
+
+
+    #logo{
+        padding: 0px 0px 0px 0px;
+        font-size: 35px;
+        float: left;
+        transition: ease-in-out 0.5s;
+        font-family: "Inria", Serif;
+    }
+
+    #logo:hover {
+        color: blue;
+    }
+
+    li{
+        padding-inline: 80px;
+        padding-right: 10px;
+    };
+
+    a{
+        text-decoration: none;
+        color: white;
+    }
+
+}
+
+.img-section{
+    grid-column: 1/4;
+    padding: 60px 0px 45px 80px;
+    text-align: center;
+    img{
+        width: 130%;
+        border-radius: 50%;
+        transition: ease-in-out 0.8s;
+        
+    }
+}
+
+.text-section  {
+    grid-column: 4/11;
+    padding: 130px 0px 45px 260px;
+    color: black;
+    font-weight: bold;
+
+    ul {
+        list-style-type: none;
+        font-size: 38px;
+       
+    }
+
+    li:nth-child(3){
+        font-family: "Inria", Serif; 
+        padding: 80px 0px 0px ;
+        
+        
+    }
+
+   
+}
+
+
+
+@media screen and (max-width: 1200px){
+    
+    .navbar{
+        ul{
+            font-size: 35px;
+        }
+
+        li{
+            padding-inline: 40px;
+        }
+
+        #logo{
+            font-size: 35px;
+        }
+
+
+    }
+
+    .img-section{
+    padding: 60px 0px 0px 70px;
+    img{
+        width: 130%;
+    }
+    }
+
+    .text-section{
+        padding: 100px 0px 0px 120px;
+        ul{
+            font-size: 38px;
+        }
+    }
+}
+
+@media screen and (max-width: 1000px){
+    
+    .navbar{
+        ul{
+            font-size: 30px;
+        }
+
+        li{
+            padding-inline: 13px;
+        }
+
+        #logo{
+            font-size: 30px;
+        }
+    }
+
+    .img-section{
+    padding:  60px 0px 0px 70px;
+    img{
+        width: 120%;
+    }
+    }
+
+    .text-section{
+        padding: 100px 0px 0px 180px;
+        ul{
+            font-size: 30px;
+        }
+    }
+}
+
+@media screen and (max-width: 900px){
+    
+    .navbar{
+        ul{
+            font-size: 30px;
+        }
+
+        li{
+            padding-inline: 15px;
+        }
+
+        #logo{
+            padding: 0px 0px 0px 20px;
+            font-size: 30px;
+        }
+    }
+
+    .img-section{
+    padding: 60px 0px 0px 40px;
+    img{
+        width: 110%;
+    }
+    }
+
+    .text-section{
+        padding:  100px 0px 0px 120px;
+        ul{
+            font-size: 25px;
+        }
+    }
+
+    .footer{
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 760px){
+    
+    .navbar{
+        ul{
+            display: none;
+        }
+
+        #menu{
+            display: block;
+            color: white;
+            float: right;
+            font-size: 20px;
+        }
+
+        #logo{
+            padding: 0px 0px 0px 10px;
+            font-size: 30px;
+        }
+    }
+
+    .img-section{
+    grid-column: 1/11;
+    padding: 10px;
+    img{
+        width: 30%;
+    }
+    }
+
+    .text-section{
+        grid-column: 1/11;
+        padding: 5px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        ul{
+            font-size: 28px;
+        }
+    }
+}
+
+@media screen and (max-width: 550px){
+    
+    .navbar{
+        ul{
+            display: none;
+        }
+
+        #menu{
+            display: block;
+            color: white;
+            float: right;
+            font-size: 20px;
+        }
+
+        #logo{
+            padding: 0px 0px 0px 10px;
+            font-size: 30px;
+        }
+    }
+
+    .img-section{
+    grid-column: 1/11;
+    padding: 10px;
+    img{
+        width: 40%;
+    }
+    }
+
+    .text-section{
+        grid-column: 1/11;
+        padding: 10px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        ul{
+            font-size: 22px;
+        }
+    }
+}
+
+@media screen and (max-width: 450px){
+    
+    .navbar{
+        ul{
+            display: none;
+        }
+
+        #menu{
+            display: block;
+            color: white;
+            float: right;
+            font-size: 20px;
+        }
+
+        #logo{
+            padding: 0px;
+            font-size: 25px;
+        }
+    }
+
+    .img-section{
+    grid-column: 1/11;
+    padding: 10px;
+    img {
+        width: 50%;
+    }
+    }
+
+    .text-section{
+        grid-column: 1/11;
+        padding: 10px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        ul{
+            font-size: 21px;
+        }
+    }
+}
+
+@media screen and (max-width: 380px){
+    
+    .navbar{
+        ul{
+            display: none;
+        }
+
+        #menu{
+            display: block;
+            color: white;
+            float: right;
+            font-size: 15px;
+        }
+
+        #logo{
+            padding: 0px;
+            font-size: 15px;
+        }
+    }
+
+    .img-section{
+    grid-column: 1/11;
+    padding: 10px 0px 0px 0px;
+    img{
+        width: 50%;
+    }
+    }
+
+    .text-section{
+        grid-column: 1/11;
+        padding: 0px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        ul{
+            font-size: 12px;
+        }
+    }
+
+}

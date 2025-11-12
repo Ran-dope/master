@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/aboreto" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/vollkorn-sc" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/vina-sans" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <a href="" id="logo"> MY PORTFOLIO </a>
+
+                <ul class="nav-links" id="nav-links">
+                <li><a href="index.html"> HOME </a></li>
+                <li><a href="about.html" class="active">ABOUT</a></li>
+                <li><a href="contact.html"> CONTACT </a></li>
+            </ul>
+            <span id="menu">&#9776</span>
+        </div>
+
+        <div class="img-section">
+            <img src="img.jpg" alt="">
+        </div>
+
+        <div class="text-section">
+            <ul>
+                
+                <li>  Hi! I am Rhandolf Paul M. Cadeliña </li>
+                <li> Living  at Brgy. Malaga, Bindoy, Neg. Or.</li>
+                <li> Studying at NORSU Bais - Campus 1  </li><br>
+
+                <p class="qoute"> "IF YOU WANT IT, WORK FOR IT" </p>
+            </ul>
+        </div>
+        </div>
+                            <script>
+                const menu =
+                document.getElementById('menu');
+                const navLinks =
+                document.getElementById('nav-links');
+
+                menu.addEventListener('click', () => { navLinks.classList.toggle('show');});
+                </script>
+
+</body>
+</html>

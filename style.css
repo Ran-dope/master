@@ -16,45 +16,43 @@ body{
 }
 
 .navbar{
-    padding: 20px;  
+    padding: 20px;
     grid-column: 1/11;
     background-color: black;
+}
 
-    #menu{
-        display: none;
-    }
+.navbar #menu{
+    display: none;
+}
 
-    ul{
-        list-style-type: none;
-        font-family: "Inria", Serif;
-        display: flex;
-        float: right;
-        font-size: 35px;
-    }
+.navbar ul{
+    list-style-type: none;
+    font-family: "Inria", Serif;
+    display: flex;
+    float: right;
+    font-size: 35px;
+}
 
+.navbar #logo{
+    padding: 0px 0px 0px 0px;
+    font-size: 35px;
+    float: left;
+    transition: ease-in-out 0.5s;
+    font-family: "Inria", Serif;
+}
 
-    #logo{
-        padding: 0px 0px 0px 0px;
-        font-size: 35px;
-        float: left;
-        transition: ease-in-out 0.5s;
-        font-family: "Inria", Serif;
-    }
+.navbar #logo:hover {
+    color: blue;
+}
 
-    #logo:hover {
-        color: blue;
-    }
+.navbar li{
+    padding-inline: 80px;
+    padding-right: 10px;
+}
 
-    li{
-        padding-inline: 80px;
-        padding-right: 10px;
-    };
-
-    a{
-        text-decoration: none;
-        color: white;
-    }
-
+.navbar a{
+    text-decoration: none;
+    color: white;
 }
 
 .img-section{
@@ -83,7 +81,7 @@ body{
 
     li:nth-child(3){
         font-family: "Inria", Serif; 
-        padding: 80px 0px 0px ;
+        padding: 0px 0px 0px ;
         
         
     }
@@ -94,21 +92,17 @@ body{
 
 
 @media screen and (max-width: 1200px){
-    
-    .navbar{
-        ul{
-            font-size: 35px;
-        }
 
-        li{
-            padding-inline: 40px;
-        }
+    .navbar ul{
+        font-size: 35px;
+    }
 
-        #logo{
-            font-size: 35px;
-        }
+    .navbar li{
+        padding-inline: 40px;
+    }
 
-
+    .navbar #logo{
+        font-size: 35px;
     }
 
     .img-section{
@@ -127,19 +121,17 @@ body{
 }
 
 @media screen and (max-width: 1000px){
-    
-    .navbar{
-        ul{
-            font-size: 30px;
-        }
 
-        li{
-            padding-inline: 13px;
-        }
+    .navbar ul{
+        font-size: 30px;
+    }
 
-        #logo{
-            font-size: 30px;
-        }
+    .navbar li{
+        padding-inline: 13px;
+    }
+
+    .navbar #logo{
+        font-size: 30px;
     }
 
     .img-section{
@@ -158,20 +150,18 @@ body{
 }
 
 @media screen and (max-width: 900px){
-    
-    .navbar{
-        ul{
-            font-size: 30px;
-        }
 
-        li{
-            padding-inline: 15px;
-        }
+    .navbar ul{
+        font-size: 30px;
+    }
 
-        #logo{
-            padding: 0px 0px 0px 20px;
-            font-size: 30px;
-        }
+    .navbar li{
+        padding-inline: 15px;
+    }
+
+    .navbar #logo{
+        padding: 0px 0px 0px 20px;
+        font-size: 30px;
     }
 
     .img-section{
@@ -194,23 +184,36 @@ body{
 }
 
 @media screen and (max-width: 760px){
-    
-    .navbar{
-        ul{
-            display: none;
-        }
 
-        #menu{
-            display: block;
-            color: white;
-            float: right;
-            font-size: 20px;
-        }
+    .navbar ul{
+        display: none;
+    }
 
-        #logo{
-            padding: 0px 0px 0px 10px;
-            font-size: 30px;
-        }
+    .navbar #menu{
+        display: block;
+        color: white;
+        float: right;
+        font-size: 20px;
+    }
+
+    .navbar #logo{
+        padding: 0px 0px 0px 10px;
+        font-size: 30px;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: rgb(48, 1, 54);
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        border-radius: 5px;
+        width: 150px;
+    }
+
+    .nav-links.show {
+        display: flex;
+        font-size: 15px;
     }
 
     .img-section{
@@ -234,23 +237,36 @@ body{
 }
 
 @media screen and (max-width: 550px){
-    
-    .navbar{
-        ul{
-            display: none;
-        }
 
-        #menu{
-            display: block;
-            color: white;
-            float: right;
-            font-size: 20px;
-        }
+    .navbar ul{
+        display: none;
+    }
 
-        #logo{
-            padding: 0px 0px 0px 10px;
-            font-size: 30px;
-        }
+    .navbar #menu{
+        display: block;
+        color: white;
+        float: right;
+        font-size: 20px;
+    }
+
+    .navbar #logo{
+        padding: 0px 0px 0px 10px;
+        font-size: 30px;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: rgb(48, 1, 54);
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        border-radius: 5px;
+        width: 150px;
+    }
+
+    .nav-links.show {
+        display: flex;
+        font-size: 15px;
     }
 
     .img-section{
@@ -274,23 +290,36 @@ body{
 }
 
 @media screen and (max-width: 450px){
-    
-    .navbar{
-        ul{
-            display: none;
-        }
 
-        #menu{
-            display: block;
-            color: white;
-            float: right;
-            font-size: 20px;
-        }
+    .navbar ul{
+        display: none;
+    }
 
-        #logo{
-            padding: 0px;
-            font-size: 25px;
-        }
+    .navbar #menu{
+        display: block;
+        color: white;
+        float: right;
+        font-size: 20px;
+    }
+
+    .navbar #logo{
+        padding: 0px;
+        font-size: 25px;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: rgb(48, 1, 54);
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        border-radius: 5px;
+        width: 150px;
+    }
+
+    .nav-links.show {
+        display: flex;
+        font-size: 15px;
     }
 
     .img-section{
@@ -314,23 +343,37 @@ body{
 }
 
 @media screen and (max-width: 380px){
-    
-    .navbar{
-        ul{
-            display: none;
-        }
 
-        #menu{
-            display: block;
-            color: white;
-            float: right;
-            font-size: 15px;
-        }
+    .navbar ul{
+        display: none;
+    }
 
-        #logo{
-            padding: 0px;
-            font-size: 15px;
-        }
+    .navbar #menu{
+        display: block;
+        color: white;
+        float: right;
+        font-size: 10px;
+    }
+
+    .navbar #logo{
+        padding: 0px;
+        font-size: 13px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: rgb(48, 1, 54);
+        position: absolute;
+        top: 40px;
+        right: 20px;
+        border-radius: 5px;
+        width: 70px;
+    }
+
+    .nav-links.show {
+        display: flex;
+        font-size: 12px;
     }
 
     .img-section{
@@ -347,6 +390,7 @@ body{
         display: flex;
         justify-content: center;
         align-items: center;
+
         ul{
             font-size: 12px;
         }
